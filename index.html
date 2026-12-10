@@ -5,6 +5,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Zorvexa BD — দোকান ও ব্যবসার ওয়েবসাইট তৈরি</title>
 <meta name="description" content="Zorvexa BD — দোকান ও ব্যবসার জন্য ওয়েবসাইট, অনলাইন শপ আর ম্যানেজমেন্ট অ্যাপ তৈরি করা হয়। প্রথম ১৫ মাস সম্পূর্ণ ফ্রি।" />
+<link rel="manifest" href="manifest.json" />
+<meta name="theme-color" content="#14213a" />
+<meta name="mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-title" content="Zorvexa BD" />
+<link rel="apple-touch-icon" href="apple-touch-icon.png" />
+<link rel="icon" type="image/png" href="icon-192.png" />
 <style>
   * { box-sizing: border-box; margin: 0; padding: 0; }
   body { font-family: "Hind Siliguri", system-ui, sans-serif; color: #1d2733; background: #fbfaf7; line-height: 1.65; }
@@ -113,6 +120,32 @@
     </div>
   </section>
 
+  <section>
+    <h2>ওয়েবসাইটের জন্য তথ্য দিন</h2>
+    <p class="lead">নিচের তথ্যগুলো পূরণ করে পাঠালেই আমরা আপনার সঙ্গে যোগাযোগ করে ওয়েবসাইটের কাজ শুরু করব।</p>
+    <div class="card" style="max-width:560px;margin:0 auto">
+      <form id="reqForm">
+        <label style="display:block;font-weight:600;margin:10px 0 4px" for="rName">আপনার নাম</label>
+        <input id="rName" required style="width:100%;padding:10px;border:1px solid #cfc8b4;border-radius:8px;font-size:15px;font-family:inherit" />
+        <label style="display:block;font-weight:600;margin:10px 0 4px" for="rPhone">মোবাইল নম্বর</label>
+        <input id="rPhone" required inputmode="tel" style="width:100%;padding:10px;border:1px solid #cfc8b4;border-radius:8px;font-size:15px;font-family:inherit" />
+        <label style="display:block;font-weight:600;margin:10px 0 4px" for="rShop">দোকান / ব্যবসার নাম</label>
+        <input id="rShop" required style="width:100%;padding:10px;border:1px solid #cfc8b4;border-radius:8px;font-size:15px;font-family:inherit" />
+        <label style="display:block;font-weight:600;margin:10px 0 4px" for="rType">কোন ধরনের ওয়েবসাইট চান?</label>
+        <select id="rType" style="width:100%;padding:10px;border:1px solid #cfc8b4;border-radius:8px;font-size:15px;font-family:inherit">
+          <option>অনলাইন দোকানের ওয়েবসাইট</option>
+          <option>ম্যানেজমেন্ট অ্যাপ (মাদরাসা/স্কুল/দোকান)</option>
+          <option>ব্যবসার ওয়েবসাইট</option>
+          <option>অন্যান্য</option>
+        </select>
+        <label style="display:block;font-weight:600;margin:10px 0 4px" for="rDetail">আর কিছু জানাতে চাইলে লিখুন (ঐচ্ছিক)</label>
+        <textarea id="rDetail" rows="3" style="width:100%;padding:10px;border:1px solid #cfc8b4;border-radius:8px;font-size:15px;font-family:inherit"></textarea>
+        <button class="btn" type="submit" style="width:100%;margin-top:14px;border:0;cursor:pointer;font-size:16px">WhatsApp-এ পাঠান</button>
+        <p style="color:#4c5a68;font-size:13px;text-align:center;margin-top:8px">পাঠালে WhatsApp খুলবে — সেখান থেকে পাঠিয়ে দিলেই তথ্য আমাদের কাছে পৌঁছে যাবে।</p>
+      </form>
+    </div>
+  </section>
+
   <section class="contact">
     <h2>আজই কথা বলুন</h2>
     <p class="lead">আপনার দোকানের ওয়েবসাইট নিয়ে যেকোনো প্রশ্নে কল বা WhatsApp করুন।</p>
@@ -122,10 +155,54 @@
       <a class="btn light" href="tel:+8801609114365">কল করুন</a>
     </div>
   </section>
+
+  <section style="padding-bottom:44px">
+    <div class="card" style="max-width:560px;margin:0 auto;text-align:center">
+      <h3 style="margin-bottom:6px">মালিকের নিয়ন্ত্রণ</h3>
+      <p style="margin-bottom:14px">শুধু Zorvexa BD-এর মালিকের জন্য — পাসওয়ার্ড দিয়ে ঢুকতে হবে।</p>
+      <div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap">
+        <a class="btn alt" href="https://nuim-shop.netlify.app/master" target="_blank" rel="noopener">মাস্টার প্যানেল (ক্লায়েন্ট ও মেয়াদ)</a>
+        <a class="btn light" href="https://nuim-shop.netlify.app/admin/" target="_blank" rel="noopener">Nuim Shop অ্যাডমিন</a>
+      </div>
+      <div style="margin-top:16px">
+        <button class="btn" id="installBtn" style="border:0;cursor:pointer;display:none">অ্যাপ হিসেবে ইনস্টল করুন</button>
+        <p id="installHint" style="font-size:13px;color:#6b7684">এই সাইটটা ফোনে অ্যাপের মতো রাখতে ব্রাউজারের মেনু থেকে “Add to Home screen” চাপুন।</p>
+      </div>
+    </div>
+  </section>
 </div>
 
 <footer>
   <div class="wrap">© Zorvexa BD — দোকান ও ব্যবসার ওয়েবসাইট তৈরি সেবা।</div>
 </footer>
+<script>
+  if ("serviceWorker" in navigator) {
+    window.addEventListener("load", function () { navigator.serviceWorker.register("sw.js").catch(function () {}); });
+  }
+  var deferredPrompt = null;
+  window.addEventListener("beforeinstallprompt", function (e) {
+    e.preventDefault();
+    deferredPrompt = e;
+    document.getElementById("installBtn").style.display = "inline-block";
+    document.getElementById("installHint").style.display = "none";
+  });
+  document.getElementById("installBtn").addEventListener("click", function () {
+    if (!deferredPrompt) return;
+    deferredPrompt.prompt();
+    deferredPrompt.userChoice.then(function () { deferredPrompt = null; document.getElementById("installBtn").style.display = "none"; });
+  });
+  document.getElementById("reqForm").addEventListener("submit", function (e) {
+    e.preventDefault();
+    var lines = [
+      "নতুন ওয়েবসাইটের অনুরোধ (Zorvexa BD)",
+      "নাম: " + document.getElementById("rName").value.trim(),
+      "মোবাইল: " + document.getElementById("rPhone").value.trim(),
+      "দোকান/ব্যবসা: " + document.getElementById("rShop").value.trim(),
+      "ধরন: " + document.getElementById("rType").value,
+      "বিস্তারিত: " + (document.getElementById("rDetail").value.trim() || "—")
+    ];
+    window.open("https://wa.me/8801609114365?text=" + encodeURIComponent(lines.join("\n")), "_blank");
+  });
+</script>
 </body>
 </html>
